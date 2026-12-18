@@ -10,7 +10,7 @@ Everything here is private work, built on my own hardware and accounts. Based in
 
 ## What I bring
 
-| | |
+| Area | What you get |
 |---|---|
 | **Domain** | B2B sales and key account management in technical wholesale: I know how offers, orders, complaints and field sales actually run |
 | **Engineering** | Agent orchestration, serverless backends, data pipelines, test automation |
