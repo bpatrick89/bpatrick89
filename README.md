@@ -21,6 +21,8 @@ Everything here is private work, built on my own hardware and accounts. Based in
 ### Multi-agent orchestration platform
 Several LLMs (Claude, GPT, Gemini, local models) coordinated as one team.
 
+**Open source part: [agent-guardrails](https://github.com/bpatrick89/agent-guardrails)** contains the watchdog, the cost caps and the signed release gate, with tests.
+
 - **Shared state:** a Git repository as long-term memory and a D1 database as working memory
 - **Custom MCP server:** agents read the current situation and project status and post contributions, instead of issuing orders to each other
 - **Guard-railed code agent:** works on its own branch only; GitHub webhooks feed push and check status back; nothing reaches production without human approval
