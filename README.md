@@ -1,19 +1,22 @@
-# Patrick B. · Vienna, Austria
+# Patrick B. · Applied AI · Vienna
 
-**B2B key account management in building services. Applied AI for workflows I know firsthand.**
+I build and run AI workflows across self-hosted machines and cloud services. My focus is on what happens after an agent gets its first result: seeing what it did, resuming a session, and checking the change before it goes live.
 
-I work with installers and technical wholesalers in Austria. When an enquiry turns into a quote, the real work is often between the documents: figuring out which products fit, which prices actually apply, and what still needs a decision. Those are the kinds of problems I build for.
+## Band · Multi-agent workspace
 
-## Selected work
+I work with Patrick K. in the Team Matrix Wien association on a setup that spans servers in Vienna and Nuremberg, plus machines at home. Band is the web interface for local models, Claude Code and Codex. It lets me assign work to a specific project, follow the terminal session live and step in when needed.
 
-- **Bestellwerk · prototype.** I'm exploring how to turn an Austrian HKLS bill of quantities into a reviewable, priced offer. The goal: match products from DATANORM, apply customer-specific terms separately, and flag ambiguous items instead of guessing.
-- **Band · private AI workspace.** I connect local and cloud coding agents to a shared project workspace. I care less about how many agents are running than whether I can see who's working, test the result, and decide what ships.
-- **Lieblings-Heuriger · live web project.** An Austrian wine-tavern guide built with Cloudflare Workers and D1. A practical example of collecting scattered opening dates, checking sources, and publishing information people can use.
+- **Project context:** agents get the context they need via MCP.
+- **Delivery:** GitHub tracks code changes, GitHub Actions runs tests, and I approve production releases.
+- **Infrastructure:** self-hosted compute alongside Cloudflare Workers/D1, Vercel and Supabase, depending on the project.
 
-## Open-source sample
+## Public work
 
-[**agent-guardrails**](https://github.com/bpatrick89/agent-guardrails) is a small JavaScript component extracted from my private workspace. It watches for stuck tasks, reports budget thresholds, and checks whether a production push has recorded approval. It **reports** unapproved changes; it doesn't prevent pushes or deployments. The repository includes automated tests and runs without a model.
+- [**agent-guardrails**](https://github.com/bpatrick89/agent-guardrails): a small, tested JavaScript component that monitors stuck tasks and budget thresholds and reports production pushes without recorded approval. It alerts; it does not block pushes or deployments.
+- **Lieblings-Heuriger:** Co-founder of [lieblings-heuriger.at](https://www.lieblings-heuriger.at/).
 
-**Tools I use:** JavaScript, SQL, Cloudflare Workers/D1, GitHub Actions, Claude Code and Codex.
+## Professional background
+
+Around 20 years in technical wholesale. I work as a B2B key account manager for installers and specialist contractors in Vienna and Lower Austria. I build and run these AI projects independently of my employer.
 
 [LinkedIn](https://www.linkedin.com/in/patrick-bastl-6ba600295/)
