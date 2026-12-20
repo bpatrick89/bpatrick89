@@ -13,6 +13,7 @@ I work with Patrick K. in the Team Matrix Wien association on a setup that spans
 ## Public work
 
 - [**agent-guardrails**](https://github.com/bpatrick89/agent-guardrails): a small, tested JavaScript component that monitors stuck tasks and budget thresholds and reports production pushes without recorded approval. It alerts; it does not block pushes or deployments.
+- [**quote-grounded-dates**](https://github.com/bpatrick89/quote-grounded-dates): reads dates from messy web pages with a small LLM and keeps only what a verbatim quote on the page proves. Every rejected date comes with its reason. Extracted from the pipeline behind Lieblings-Heuriger.
 - **Lieblings-Heuriger:** Co-founder of [lieblings-heuriger.at](https://www.lieblings-heuriger.at/).
 
 ## Professional background
