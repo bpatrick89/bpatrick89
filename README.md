@@ -4,7 +4,7 @@ I build and run AI workflows across self-hosted machines and cloud services. My 
 
 ## Band · Multi-agent workspace
 
-I work with Patrick K. in the Team Matrix Wien association on a setup that spans servers in Vienna and Nuremberg, plus machines at home. Band is the web interface for local models, Claude Code and Codex. It lets me assign work to a specific project, follow the terminal session live and step in when needed.
+In the Team Matrix Wien association I work on a setup that spans self-hosted servers and machines at home. Band is the web interface for local models, Claude Code and Codex. It lets me assign work to a specific project, follow the terminal session live and step in when needed.
 
 - **Project context:** agents get the context they need via MCP.
 - **Delivery:** GitHub tracks code changes, GitHub Actions runs tests, and I approve production releases.
